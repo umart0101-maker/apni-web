@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Tayyab Quran Academy | Online Quran Classes</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-book-quran"></i>
+                <span>Al Tayyab</span> Quran Academy
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Why Us</a></li>
+                <li><a href="#courses">Courses</a></li>
+            </ul>
+            <a href="#admission" class="btn-primary">Enroll Now <i class="fa-solid fa-arrow-right"></i></a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <button class="close-menu" id="closeMenuBtn"><i class="fa-solid fa-xmark"></i></button>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Why Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#admission" class="btn-primary">Enroll Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Online Quran Education for Global Muslims</span>
+                <h1 class="hero-title">Empower Your Child with Online Quran Education</h1>
+                <p class="hero-subtitle">Learn Noorani Qaida, Nazra, Hifz, and Tajweed from the comfort of your home with our certified and experienced tutors. Flexible timings for all time zones.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#admission" class="btn-primary btn-large">Start Free Trial <i class="fa-solid fa-graduation-cap"></i></a>
+                    <button class="btn-secondary btn-large" id="playVideoBtn"><i class="fa-solid fa-play"></i> Watch Intro</button>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Students Worldwide</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>24/7 Availability</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <span>1-on-1 Sessions</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="video-placeholder" id="videoTrigger">
+                    <img src="https://images.unsplash.com/photo-1609599006353-e629aaab31ce?auto=format&fit=crop&q=80&w=800" alt="Quran Learning" class="hero-img">
+                    <div class="play-button-overlay">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="video-wrapper">
+                <!-- Replace src with an actual intro video or YouTube embed -->
+                <iframe id="youtubePlayer" width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Al Tayyab Intro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="modal-text">
+                <h3>Welcome to Al Tayyab Quran Academy</h3>
+                <p>We provide a comprehensive and loving environment for children and adults to connect with the Holy Quran. See how our 1-on-1 sessions work from the comfort of your home.</p>
+                <a href="#admission" class="btn-primary" onclick="document.getElementById('videoModal').classList.remove('active');">Enroll Today</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="features section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Why Choose Us</span>
+                <h2 class="title">Excellence in Online Islamic Education</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h3>Certified Tutors</h3>
+                    <p>Highly qualified, experienced, and verified male & female teachers adept at teaching students of all ages.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h3>Flexible Timings</h3>
+                    <p>Schedule your classes 24/7 according to your local timezone in the US, UK, Canada, Australia, and worldwide.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+                    <h3>1-on-1 Interactive</h3>
+                    <p>Personalized attention ensures faster progress. Screen sharing and interactive whiteboards keep students engaged.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Safe Environment</h3>
+                    <p>Secure online platforms ensuring a safe, respectful, and comfortable learning environment right from your home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Our Offerings</span>
+                <h2 class="title">Comprehensive Islamic Courses</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="https://images.unsplash.com/photo-1572949645841-094f3a9c4c94?auto=format&fit=crop&q=80&w=600" alt="Noorani Qaida">
+                    </div>
+                    <div class="course-content">
+                        <h3>Noorani Qaida</h3>
+                        <p>The perfect foundation for beginners and children to learn Arabic alphabets and basic pronunciation rules.</p>
+                        <ul class="course-features">
+                            <li><i class="fa-solid fa-check text-gold"></i> Arabic Alphabets</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Pronunciation</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Makharij basics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?auto=format&fit=crop&q=80&w=600" alt="Quran Nazra">
+                    </div>
+                    <div class="course-content">
+                        <h3>Quran Reading (Nazra)</h3>
+                        <p>Learn to read the Holy Quran fluently with correct pronunciation (Tajweed) and understanding of basic rules.</p>
+                        <ul class="course-features">
+                            <li><i class="fa-solid fa-check text-gold"></i> Fluent Reading</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Basic Tajweed</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Daily Supplications</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-img">
+                        <img src="https://images.unsplash.com/photo-1601142634808-38923eb7c560?auto=format&fit=crop&q=80&w=600" alt="Quran Hifz">
+                    </div>
+                    <div class="course-content">
+                        <h3>Quran Memorization (Hifz)</h3>
+                        <p>A structured program for students wishing to commit the Holy Quran to memory, guided by expert Hafiz tutors.</p>
+                        <ul class="course-features">
+                            <li><i class="fa-solid fa-check text-gold"></i> Structured Plans</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Daily Revision</li>
+                            <li><i class="fa-solid fa-check text-gold"></i> Regular Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Form Section -->
+    <section id="admission" class="admission section text-white relative">
+        <div class="admission-overlay"></div>
+        <div class="container relative z-index-1">
+            <div class="admission-grid">
+                <div class="admission-info">
+                    <h2>Start Your Journey Today</h2>
+                    <p>Fill out the form to register for a complimentary trial class. Our representative will contact you shortly to schedule an evaluation session.</p>
+                    
+                    <div class="contact-methods mt-4">
+                        <div class="contact-item">
+                            <i class="fa-brands fa-whatsapp text-gold"></i>
+                            <div>
+                                <h4>WhatsApp Us</h4>
+                                <p>+92 3XX XXXXXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-regular fa-envelope text-gold"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>info@altayyabacademy.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-trust-badges mt-4">
+                        <span><i class="fa-solid fa-shield-check"></i> Secure Registration</span>
+                        <span><i class="fa-solid fa-headset"></i> 24/7 Support</span>
+                    </div>
+                </div>
+                
+                <div class="admission-form-wrapper glass-panel">
+                    <h3 class="form-title">Student Registration File</h3>
+                    <form id="admissionForm" class="admission-form">
+                        
+                        <div class="form-group">
+                            <label for="studentName"><i class="fa-solid fa-user"></i> Student Name *</label>
+                            <input type="text" id="studentName" placeholder="Enter full name" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="studentAge"><i class="fa-solid fa-calendar"></i> Age *</label>
+                                <input type="number" id="studentAge" placeholder="e.g. 10" min="4" max="99" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gender"><i class="fa-solid fa-venus-mars"></i> Gender *</label>
+                                <select id="gender" required>
+                                    <option value="" disabled selected>Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="country"><i class="fa-solid fa-globe"></i> Country *</label>
+                            <select id="country" required>
+                                <option value="" disabled selected>Select your residence country</option>
+                                <option value="US">United States</option>
+                                <option value="UK">United Kingdom</option>
+                                <option value="CA">Canada</option>
+                                <option value="AU">Australia</option>
+                                <option value="UAE">United Arab Emirates</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course"><i class="fa-solid fa-book"></i> Desired Course *</label>
+                            <select id="course" required>
+                                <option value="" disabled selected>Select a course</option>
+                                <option value="qaida">Noorani Qaida</option>
+                                <option value="nazra">Nazra (Quran Reading)</option>
+                                <option value="hifz">Hifz (Memorization)</option>
+                                <option value="tajweed">Tajweed</option>
+                                <option value="islamic_studies">Islamic Studies</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact"><i class="fa-brands fa-whatsapp"></i> WhatsApp / Contact Number *</label>
+                            <input type="tel" id="contact" placeholder="e.g. +1 234 567 8900" required>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary w-100 mt-2">Submit Application <i class="fa-solid fa-paper-plane"></i></button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-logo mb-2">
+                <i class="fa-solid fa-book-quran text-gold" style="font-size: 2rem;"></i>
+                <h2 style="color: white; margin-top: 10px;">Al Tayyab <span style="font-weight: 300;">Quran Academy</span></h2>
+            </div>
+            <p style="color: rgba(255,255,255,0.7); max-width: 500px; margin: 0 auto; margin-bottom: 20px;">Spreading the light of the Quran across the globe with dedication and excellence.</p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Al Tayyab Quran Academy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
